@@ -1,0 +1,42 @@
+HTTrack3.49-2+htsswf+htsjava launched on Fri, 09 Jan 2026 14:33:28 at https://stalkea.ai +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "pt_BR, en, *" https://stalkea.ai -O1 "C:\Meus Sites\stalkear" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+14:33:36	Error: 	"Not Found" (404) at link https://stalkea.ai/scripts/core/geral.obf.js?v=2 (from https://stalkea.ai/)
+14:33:36	Error: 	"Not Found" (404) at link https://stalkea.ai/img.src, window.location.origin (from https://stalkea.ai/)
+14:33:36	Error: 	"Not Found" (404) at link https://stalkea.ai/images/ (from https://stalkea.ai/)
+14:33:36	Error: 	"Not Found" (404) at link https://stalkea.ai/image-proxy.php (from https://stalkea.ai/)
+14:33:36	Error: 	"Not Found" (404) at link https://stalkea.ai/match[1], window.location.origin (from https://stalkea.ai/)
+14:33:36	Error: 	"Not Found" (404) at link https://stalkea.ai/logo-vert-transparente.png (from https://stalkea.ai/)
+14:33:36	Error: 	"Forbidden" (403) at link https://stalkea.ai/pages/ (from https://stalkea.ai/)
+14:33:36	Error: 	"Not Found" (404) at link https://stalkea.ai/feedPath, window.location.href (from https://stalkea.ai/)
+14:33:36	Error: 	"Not Found" (404) at link https://stalkea.ai/STALKEA.AI (from https://stalkea.ai/)
+14:33:48	Error: 	"Not Found" (404) at link https://stalkea.ai/fonts/ba9851c3c22cd980-s.woff2 (from https://stalkea.ai/styles/main.css)
+14:33:48	Error: 	"Not Found" (404) at link https://stalkea.ai/fonts/21350d82a1f187e9-s.woff2 (from https://stalkea.ai/styles/main.css)
+14:33:48	Error: 	"Not Found" (404) at link https://stalkea.ai/fonts/c5fe6dc8356a8c31-s.woff2 (from https://stalkea.ai/styles/main.css)
+14:33:48	Error: 	"Not Found" (404) at link https://stalkea.ai/fonts/19cfc7226ec3afaa-s.woff2 (from https://stalkea.ai/styles/main.css)
+14:33:48	Error: 	"Not Found" (404) at link https://stalkea.ai/fonts/df0a9ae256c0569c-s.woff2 (from https://stalkea.ai/styles/main.css)
+14:33:48	Error: 	"Not Found" (404) at link https://stalkea.ai/fonts/8e9860b6e62d6359-s.woff2 (from https://stalkea.ai/styles/main.css)
+14:33:48	Error: 	"Not Found" (404) at link https://stalkea.ai/fonts/e4af272ccee01ff0-s.p.woff2 (from https://stalkea.ai/styles/main.css)
+14:33:52	Error: 	"Not Found" (404) at link https://stalkea.ai/pages/image-proxy.php (from https://stalkea.ai/pages/feed.html)
+14:33:52	Error: 	"Not Found" (404) at link https://stalkea.ai/pages/${post.caption.replace(/ (from https://stalkea.ai/pages/feed.html)
+14:33:52	Error: 	"Not Found" (404) at link https://stalkea.ai/pages/window.location.href (from https://stalkea.ai/pages/cta.html)
+14:33:52	Error: 	"Not Found" (404) at link https://stalkea.ai/pages/cf1.png (from https://stalkea.ai/pages/cta.html)
+14:33:52	Error: 	"Not Found" (404) at link https://stalkea.ai/pages/cf2.png (from https://stalkea.ai/pages/cta.html)
+14:33:52	Error: 	"Not Found" (404) at link https://stalkea.ai/pages/${profilePicUrl} (from https://stalkea.ai/pages/cta.html)
+14:33:52	Error: 	"Not Found" (404) at link https://stalkea.ai/pages/parsed.external_url (from https://stalkea.ai/pages/cta.html)
+14:33:52	Error: 	"Not Found" (404) at link https://stalkea.ai/pages/checkoutUrl (from https://stalkea.ai/pages/cta.html)
+14:33:52	Error: 	"Not Found" (404) at link https://stalkea.ai/pages/baseCheckoutUrl (from https://stalkea.ai/pages/cta.html)
+14:33:52	Error: 	"Not Found" (404) at link https://stalkea.ai/pages/assets/images/ (from https://stalkea.ai/pages/direct.html)
+14:33:52	Error: 	"Forbidden" (403) at link https://stalkea.ai/assets/images/ (from https://stalkea.ai/pages/direct.html)
+14:33:52	Error: 	"Not Found" (404) at link https://stalkea.ai/pages/images/ (from https://stalkea.ai/pages/direct.html)
+14:33:52	Error: 	"Not Found" (404) at link https://stalkea.ai/pages/perfil-sem-foto.jpeg (from https://stalkea.ai/pages/direct.html)
+14:33:58	Error: 	"Not Found" (404) at link https://stalkea.ai/pages/js/auth-check.js (from https://stalkea.ai/pages/chat-4.html)
+14:33:58	Error: 	"Not Found" (404) at link https://stalkea.ai/pages/js/api.js (from https://stalkea.ai/pages/chat-4.html)
+
+HTTrack Website Copier/3.49-2 mirror complete in 30 seconds : 129 links scanned, 97 files written (9209758 bytes overall) [7776109 bytes received at 259203 bytes/sec], 2056844 bytes transferred using HTTP compression in 74 files, ratio 23%, 21.5 requests per connection
+(31 errors, 0 warnings, 0 messages)
